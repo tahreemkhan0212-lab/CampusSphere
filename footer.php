@@ -1,0 +1,1 @@
+</section><footer class="footer">© <?=date('Y')?> CampusSphere · Campus administration made simple</footer></main></div><script src="assets/app.js"></script></body></html>
